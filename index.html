@@ -3,224 +3,167 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Sri Pambanda Panchamukha Anjaneya Swamy Peetham | Chigurumamidi</title>
-  <meta name="description" content="Visit Sri Pambanda Panchamukha Anjaneya Swamy Peetham in Chigurumamidi, Karimnagar, Telangana. View darshan timings, temple location and contact details.">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#7b210c">
-
+  <title>Sri Pambanda Panchamukha Anjaneya Swamy Vari Peetham</title>
+  <meta name="description" content="Visit Sri Pambanda Panchamukha Anjaneya Swamy Vari Peetham at Chigurumamidi, Karimnagar, Telangana. View darshan timings, temple details and contact information.">
+  <meta name="theme-color" content="#7b2b10">
   <style>
     :root {
       --maroon: #641b0b;
-      --deep-maroon: #421207;
-      --saffron: #a83a0b;
-      --cream: #fff8eb;
-      --light-gold: #ffedc9;
-      --text: #40200c;
+      --deep: #421207;
+      --saffron: #a85a18;
+      --cream: #fff8e9;
+      --gold: #e8c987;
+      --ink: #40200c;
     }
-
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
       background: var(--cream);
-      color: var(--text);
-      line-height: 1.65;
+      line-height: 1.6;
     }
-
     header {
-      background: linear-gradient(135deg, var(--maroon), #9a3510);
-      color: #fff;
+      background: var(--maroon);
+      color: white;
       text-align: center;
-      padding: 34px 16px;
+      padding: 22px 14px;
+      border-bottom: 4px solid var(--gold);
     }
-    .symbol { font-size: 42px; }
-    header h1 {
-      max-width: 950px;
-      margin: 8px auto;
-      font-size: clamp(23px, 4vw, 36px);
-      line-height: 1.25;
-    }
-    header p { margin: 8px 0 0; }
-
+    .om { font-size: 30px; color: var(--gold); }
+    header h1 { margin: 5px auto; max-width: 1000px; font-size: clamp(22px, 4vw, 34px); line-height: 1.25; }
+    header p { margin: 5px 0 0; color: #ffedcf; }
     nav {
       position: sticky;
       top: 0;
-      z-index: 10;
-      background: var(--deep-maroon);
-      padding: 10px 8px;
-      text-align: center;
+      z-index: 5;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      padding: 12px;
+      background: var(--deep);
     }
-    nav a {
-      display: inline-block;
-      color: #fff;
-      text-decoration: none;
-      margin: 5px 9px;
-      font-size: 14px;
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--gold); text-decoration: underline; }
+    .photo-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      max-width: 1120px;
+      margin: 24px auto;
+      padding: 0 18px;
+      align-items: stretch;
     }
-    nav a:hover { text-decoration: underline; }
-
-    .main-photo {
-      text-align: center;
-      padding: 16px;
-      background: var(--cream);
+    .photo-frame {
+      background: #fff;
+      border: 1px solid #ead8b9;
+      border-radius: 14px;
+      padding: 10px;
+      box-shadow: 0 3px 12px #40200c12;
     }
-    .main-photo img {
+    .photo-frame img {
       display: block;
       width: 100%;
-      max-width: 1000px;
-      height: auto;
-      max-height: 620px;
+      height: 330px;
       object-fit: contain;
-      margin: auto;
-      border-radius: 14px;
+      border-radius: 8px;
+      background: #f7f0e4;
     }
-
-    .hero {
-      background: var(--light-gold);
+    .intro {
       text-align: center;
-      padding: 58px 18px;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 10px 20px 30px;
     }
-    .hero h2 {
-      color: var(--saffron);
-      font-size: clamp(28px, 5vw, 40px);
-      margin: 0 0 10px;
-    }
-    .hero p { max-width: 760px; margin: auto; }
-
-    section { padding: 36px 16px; text-align: center; scroll-margin-top: 60px; }
-    section h2 { color: var(--saffron); font-size: 27px; }
-    .card {
-      background: #fff;
+    .intro h2, section h2 { color: var(--saffron); }
+    .intro h2 { font-size: clamp(22px, 4vw, 30px); margin-bottom: 8px; }
+    .intro p { margin: 8px auto; }
+    section { max-width: 980px; margin: 18px auto; padding: 28px 20px; scroll-margin-top: 70px; }
+    section h2 { text-align: center; margin-top: 0; }
+    .panel {
+      background: white;
+      border: 1px solid #ead8b9;
+      border-radius: 14px;
       padding: 22px;
-      margin: 14px auto;
-      max-width: 820px;
-      border-radius: 14px;
-      box-shadow: 0 2px 12px #00000012;
+      box-shadow: 0 2px 10px #40200c10;
     }
-    .time {
-      color: var(--saffron);
-      font-size: clamp(25px, 5vw, 34px);
-      font-weight: bold;
-      margin: 8px 0;
-    }
-    .button {
-      display: inline-block;
-      margin: 8px 5px;
-      padding: 12px 20px;
-      border-radius: 28px;
-      background: var(--maroon);
-      color: #fff;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .button.whatsapp { background: #168c45; }
-    .gallery-note { color: #704b35; }
-    .map-frame {
-      width: 100%;
-      height: 320px;
-      border: 0;
-      border-radius: 12px;
-    }
+    .timing { text-align: center; font-size: 19px; font-weight: bold; color: var(--maroon); }
+    .contact { text-align: center; }
+    .contact a { color: var(--maroon); font-weight: bold; }
     footer {
-      background: var(--deep-maroon);
-      color: #fff;
       text-align: center;
-      padding: 24px 16px;
+      background: var(--deep);
+      color: #ffedcf;
+      padding: 20px 14px;
+      margin-top: 30px;
     }
-    footer p { margin: 6px 0; }
-
-    @media (max-width: 520px) {
-      nav a { margin: 4px 6px; font-size: 13px; }
-      .card { padding: 18px; }
-      .map-frame { height: 260px; }
+    @media (max-width: 650px) {
+      .photo-pair { grid-template-columns: 1fr; }
+      .photo-frame img { height: 280px; }
+      nav { gap: 8px 14px; }
     }
   </style>
 </head>
-
 <body>
   <header>
-    <div class="symbol" aria-hidden="true">🙏</div>
-    <h1>Sri Pambanda Panchamukha Anjaneya Swamy Peetham</h1>
+    <div class="om" aria-hidden="true">🙏</div>
+    <h1>Sri Pambanda Panchamukha Anjaneya Swamy Vari Peetham</h1>
     <p>Welcome to the sacred temple</p>
   </header>
-
-  <div class="main-photo">
-    <!-- Keep the image file named temple-main.jpg in the same folder as this index.html file. -->
-    <img src="temple-main.jpg"
-         alt="Sri Pambanda Panchamukha Anjaneya Swamy Peetham"
-         onerror="this.style.display='none';">
-  </div>
 
   <nav aria-label="Main navigation">
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#darshan">Darshan Timings</a>
     <a href="#gallery">Gallery</a>
-    <a href="#contact">Contact & Location</a>
+    <a href="#contact">Contact &amp; Location</a>
   </nav>
 
-  <main>
-    <div class="hero" id="home">
-      <h2>Jai Sri Hanuman</h2>
-      <p>May the divine blessings of Sri Panchamukha Anjaneya Swamy bring peace, strength and well-being to all devotees.</p>
+  <main id="home">
+    <div class="photo-pair" id="gallery">
+      <div class="photo-frame">
+        <img src="temple-main.jpg" alt="Sri Pambanda Panchamukha Anjaneya Swamy Vari Peetham temple">
+      </div>
+      <div class="photo-frame">
+        <img src="panchamukhi-hanuman.png" alt="Panchamukha Hanuman">
+      </div>
+    </div>
+
+    <div class="intro">
+      <h2>Sri Pambanda Panchamukha Anjaneya Swamy Vari Peetham</h2>
+      <p>With devotion and faith, devotees are welcome to visit the sacred Peetham and receive the blessings of Sri Panchamukha Anjaneya Swamy.</p>
     </div>
 
     <section id="about">
-      <h2>About the Temple</h2>
-      <div class="card">
-        <p>Welcome to Sri Pambanda Panchamukha Anjaneya Swamy Peetham, located in Chigurumamidi, Karimnagar district, Telangana.</p>
-        <p>Temple history and additional details will be published here after they are confirmed by the temple.</p>
+      <div class="panel">
+        <h2>About the Temple</h2>
+        <p>Sri Pambanda Panchamukha Anjaneya Swamy Vari Peetham is located in Chigurumamidi village and mandal, Karimnagar district, Telangana, India.</p>
       </div>
     </section>
 
     <section id="darshan">
-      <h2>Darshan Timings</h2>
-      <div class="card">
-        <p><strong>Morning Darshan</strong></p>
-        <div class="time">7:00 AM – 12:30 PM</div>
-        <p>Tuesday, Saturday and all regular days</p>
-        <p><strong>Evening Darshan:</strong> Not available</p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <h2>Photo &amp; Video Gallery</h2>
-      <div class="card">
-        <p class="gallery-note">More temple photographs and videos will be added here.</p>
-        <p>The main temple photograph is displayed at the top of this website.</p>
+      <div class="panel">
+        <h2>Darshan Timings</h2>
+        <p class="timing">Every Day: 7:00 AM – 12:30 PM</p>
+        <p style="text-align:center">Morning darshan only.</p>
       </div>
     </section>
 
     <section id="contact">
-      <h2>Contact &amp; Location</h2>
-      <div class="card">
-        <p><strong>Temple Name:</strong><br>Sri Pambanda Panchamukha Anjaneya Swamy Peetham</p>
-        <p><strong>Address:</strong><br>Chigurumamidi Village and Mandal,<br>Karimnagar District, Telangana – 505467, India</p>
-        <p><strong>WhatsApp Contact:</strong><br><a href="https://wa.me/919490012890">+91 94900 12890</a></p>
-        <a class="button whatsapp" href="https://wa.me/919490012890" target="_blank" rel="noopener">Chat on WhatsApp</a>
-        <a class="button" href="https://www.google.com/maps/search/?api=1&query=Sri%20Pambanda%20Panchamukha%20Anjaneya%20Swamy%20Peetham%2C%20Chigurumamidi%2C%20Karimnagar%2C%20Telangana%20505467" target="_blank" rel="noopener">Open Google Maps</a>
-      </div>
-
-      <div class="card">
-        <h3>Find the Temple</h3>
-        <iframe
-          class="map-frame"
-          title="Map showing the temple search location"
-          src="https://maps.google.com/maps?q=Sri%20Pambanda%20Panchamukha%20Anjaneya%20Swamy%20Peetham%2C%20Chigurumamidi%2C%20Karimnagar%2C%20Telangana%20505467&t=&z=13&ie=UTF8&iwloc=&output=embed"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-        <p class="gallery-note">If the map pin is not exact, use the Open Google Maps link above and verify the temple listing.</p>
+      <div class="panel contact">
+        <h2>Contact &amp; Location</h2>
+        <p><strong>Address:</strong> Chigurumamidi Village and Mandal, Karimnagar District, Telangana – 505467, India.</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/919490012890">+91 9490012890</a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Sri+Pambanda+Panchamukha+Anjaneya+Swamy+Vari+Peetham+Chigurumamidi+Telangana" target="_blank" rel="noopener">Find the temple on Google Maps</a></p>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>🙏 Jai Sri Panchamukha Anjaneya Swamy 🙏</p>
-    <p>Sri Pambanda Panchamukha Anjaneya Swamy Peetham</p>
-    <p>Chigurumamidi, Karimnagar, Telangana – 505467</p>
+    <p>Om Sri Panchamukha Anjaneyaya Namaha</p>
+    <p>Sri Pambanda Panchamukha Anjaneya Swamy Vari Peetham</p>
   </footer>
 </body>
 </html>
